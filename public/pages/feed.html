@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Feed - Erica.Lyka</title>
+    <link rel="stylesheet" href="../css/feed.css" />
+    <link rel="icon" href="" type="image/png" />
+</head>
+<body>
+    <div class="navbar">
+        <h2>Erica.Lyka</h2>
+        <button class="logout" onclick="logout()">logout</button>
+    </div>
+
+    <div class="post-form">
+        <textarea id="post-content" placeholder="What's on your mind?"></textarea>
+        <button onclick="createPost()">Post</button>
+    </div>
+
+    <div class="post-container" id="post-list"></div>
+
+    <script src="../js/feed.js"></script>
+    <script src="../js/utils.js"></script>
+    
+</body>
+</html>

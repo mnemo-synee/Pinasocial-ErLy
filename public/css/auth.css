@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: skyblue;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-container {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 0px gray;
+    margin-top: 100px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.navbar {
+    display: flex;
+    flex-shrink: 0;
+    justify-content: space-between;
+    background-color:rgb(red, green, blue);
+    color: white;
+    padding: 15px;
+}
+
+ button {
+    width: 100%;
+    margin: 10px 0;
+    background-color: blue;
+    color: aquamarine;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.logout {
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout:hover {
+    background-color: brown;
+}
+
+.post-form{
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-form textarea{
+    width: 70px;
+    margin: 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+.post-form button {
+    flex-shrink: 0;
+
+}
+
+.post-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    width: 60%;
+    margin: auto;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.post-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+    margin-bottom: 10px;
+
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+
+}
+
+.post-header b {
+    font-size: 16px;
+}
+
+.post-content {
+    padding: 10px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    border-bottom: 1px solid #ccc;
+
+}
+
+.post-date {
+    color: gray;
+    font-size: 12px;
+    margin-top: 12px;
+}
